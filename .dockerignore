@@ -1,0 +1,27 @@
+# Ignore Python cache and virtualenvs
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.python-version
+.venv/
+
+# Ignore notebooks outputs checkpoints (not required but keeps build context lean)
+.ipynb_checkpoints/
+
+# Git
+.git/
+.gitignore
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Data artifacts (mounted at runtime)
+src/outputs/
+rawData/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz

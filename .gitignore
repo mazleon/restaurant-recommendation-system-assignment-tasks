@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.DS_Store
+
+# Virtual environments
+.venv
+
+# Ignore csv files
+*.csv
+
+# Ignore scripts, __pycache__, docs, rawData and rawData folder
+scripts
+__pycache__
+docs
+rawData
+
+

@@ -1,0 +1,47 @@
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: zomato-jupyter:latest
+    container_name: zomato-jupyter
+    ports:
+      - "8888:8888"
+    environment:
+      # Set one of the two below. Token is easiest for local use.
+      - JUPYTER_TOKEN=zomato
+      # - JUPYTER_PASSWORD=
+    volumes:
+      - ./:/workspace:rw
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+
+  api:
+    image: zomato-jupyter:latest
+    container_name: zomato-api
+    depends_on:
+      - jupyter
+    command: bash -lc "uvicorn src.api.main:app --host 0.0.0.0 --port 8000"
+    ports:
+      - "8220:8000"
+    volumes:
+      - ./:/workspace:rw
+    restart: unless-stopped
+
+  streamlit:
+    image: zomato-jupyter:latest
+    container_name: zomato-streamlit
+    depends_on:
+      - jupyter
+    command: bash -lc "streamlit run src/app/streamlit_app.py --server.port=8501 --server.address=0.0.0.0"
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/workspace:rw
+    restart: unless-stopped
+
+# Optional named volumes
+# volumes:
+#   jupyter_data:
+#     driver: local
