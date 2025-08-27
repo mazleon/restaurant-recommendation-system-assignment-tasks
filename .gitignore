@@ -10,13 +10,12 @@ wheels/
 # Virtual environments
 .venv
 
+
 # Ignore csv files
 *.csv
 
-# Ignore scripts, __pycache__, docs, rawData and rawData folder
-scripts
+# Ignore scripts, __pycache__, rawData and rawData folder
 __pycache__
-docs
 rawData
 
 

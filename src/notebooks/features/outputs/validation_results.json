@@ -1,0 +1,60 @@
+{
+  "data_quality": {
+    "total_restaurants": 51717,
+    "missing_names": "0",
+    "duplicate_names": "42925",
+    "missing_cuisines": "45",
+    "missing_locations": "21",
+    "metadata_columns": [
+      "restaurant_id",
+      "name",
+      "cuisines",
+      "location",
+      "rest_type",
+      "rating_numeric",
+      "cost_numeric",
+      "votes_numeric",
+      "online_order",
+      "book_table",
+      "quality_score",
+      "popularity_score",
+      "primary_cuisine"
+    ]
+  },
+  "feature_quality": {
+    "sample_size": 1000,
+    "mean_feature_value": 2782.389533530812,
+    "std_feature_value": 29095.007327236613,
+    "min_feature_value": -422.77099999999996,
+    "max_feature_value": 619376.0,
+    "zero_features": 0,
+    "constant_features": 0,
+    "feature_coverage": 0.46214285714285713
+  },
+  "matrix_quality": {
+    "shape": [
+      51717,
+      84
+    ],
+    "sparsity": 0.5257817959830837,
+    "memory_mb": 15.7174072265625,
+    "non_zero_elements": 2060112,
+    "density": 0.4742182040169162,
+    "matrix_type": "csr_matrix"
+  },
+  "file_integrity": {
+    "feature_matrix_exists": true,
+    "metadata_exists": true,
+    "feature_names_exists": true,
+    "summary_exists": true,
+    "features_directory": "/Users/saniyasultanatuba/Downloads/Python-dev/job_application_tasks/technonext/restaurant-recommendation-system-assignment-tasks/src/notebooks/features/outputs"
+  },
+  "summary_validation": {
+    "summary_restaurants": 51717,
+    "summary_features": 84,
+    "summary_sparsity": 0.5257817959830837,
+    "summary_memory_mb": 15.7174072265625,
+    "successful_saves": 4,
+    "creation_date": "2025-08-25 23:35:57"
+  }
+}
